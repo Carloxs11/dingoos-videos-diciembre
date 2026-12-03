@@ -1,0 +1,515 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Vídeos Dingoos Diciembre</title><meta name="robots" content="noindex,nofollow"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Instrument+Sans:wght@400;500;600;700&family=Fragment+Mono&display=swap">
+<style>
+/* Layout: banda de portada verde Navy + documento de una columna (máx. 980px); cada vídeo es una "ficha de rodaje" con su guion por planos. */
+:root{
+  --navy:#064035; --navy-2:#084b3d; --mint:#76f0b0; --lime:#a7e563;
+  --bg:#f0f4f3; --surface:#ffffff; --fg:#10201b; --muted:#4e5f59; --line:#d3dfdb;
+  --chip:#e7f9d3; --chip-fg:#2f5a0e; --warn-bg:#fff3d6; --warn-fg:#7a4b00;
+  --bad:#b4322a; --good:#167a4a; --accent:#0a6b55;
+  --f-display:"Poppins",system-ui,sans-serif;
+  --f-body:"Instrument Sans","Inter",system-ui,sans-serif;
+  --f-mono:"Fragment Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0b1714; --surface:#11211d; --fg:#e6f1ed; --muted:#9db3ab; --line:#23392f;
+  --chip:#1f3a12; --chip-fg:#c8f59a; --warn-bg:#3a2c0b; --warn-fg:#ffd27a;
+  --bad:#ff7d73; --good:#5fe39f; --accent:#76f0b0; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0b1714; --surface:#11211d; --fg:#e6f1ed; --muted:#9db3ab; --line:#23392f;
+  --chip:#1f3a12; --chip-fg:#c8f59a; --warn-bg:#3a2c0b; --warn-fg:#ffd27a;
+  --bad:#ff7d73; --good:#5fe39f; --accent:#76f0b0; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:16px;line-height:1.6}
+.wrap{max-width:980px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3,h4{font-family:var(--f-display);line-height:1.15;text-wrap:balance;margin:0}
+h2{font-size:clamp(1.5rem,3.2vw,2rem);font-weight:700;letter-spacing:-.01em}
+h3{font-size:1.2rem;font-weight:600}
+h4{font-size:1rem;font-weight:600}
+p{margin:0}
+.mono{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+.eyebrow{font-family:var(--f-mono);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+a{color:var(--accent)}
+
+/* Portada */
+.cover{background:var(--navy);color:#eaf6f1;padding-block:48px 40px}
+.cover .wrap{display:grid;gap:22px}
+.brandrow{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{font-family:var(--f-display);font-weight:800;font-size:1.1rem;letter-spacing:.01em;color:#fff}
+.logo span{color:var(--mint)}
+.cover .eyebrow{color:var(--mint)}
+.cover h1{font-size:clamp(2rem,6vw,3.4rem);font-weight:800;color:#fff;letter-spacing:-.02em}
+.cover h1 em{font-style:normal;color:var(--mint)}
+.cover p.lede{max-width:62ch;color:#cfe5dc;font-size:1.06rem}
+.meta{display:flex;flex-wrap:wrap;gap:8px}
+.meta span{font-family:var(--f-mono);font-size:.78rem;padding:6px 10px;border:1px solid rgba(118,240,176,.35);border-radius:999px;color:#d9f7e8}
+.deadline{background:var(--mint);color:var(--navy);font-weight:700;border-color:var(--mint)!important}
+
+main{display:grid;gap:56px;padding-block:44px 80px}
+section{display:grid;gap:20px}
+.sec-head{display:grid;gap:8px}
+.sec-head p{color:var(--muted);max-width:68ch}
+
+/* TL;DR */
+.tldr{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.tldr div{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;display:grid;gap:6px;align-content:start}
+.tldr b{font-family:var(--f-display);font-size:1rem}
+.tldr p{color:var(--muted);font-size:.95rem}
+
+/* Números */
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.kpi{background:var(--navy);color:#eaf6f1;border-radius:14px;padding:18px;display:grid;gap:4px}
+.kpi .n{font-family:var(--f-display);font-weight:800;font-size:2rem;color:var(--mint);font-variant-numeric:tabular-nums}
+.kpi .l{font-size:.9rem;color:#cfe5dc}
+.tablebox{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:400;background:color-mix(in srgb,var(--surface) 85%,var(--line))}
+tr:last-child td{border-bottom:0}
+td.num{font-family:var(--f-mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+.good{color:var(--good);font-weight:600}
+.bad{color:var(--bad);font-weight:600}
+.note{font-size:.85rem;color:var(--muted)}
+
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;display:grid;gap:10px;align-content:start;min-width:0}
+.panel ul,.panel ol{margin:0;padding-left:1.1em;display:grid;gap:6px}
+.panel li{padding-left:2px}
+.tag{display:inline-block;font-family:var(--f-mono);font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;padding:3px 8px;border-radius:999px;background:var(--chip);color:var(--chip-fg)}
+.tag.red{background:color-mix(in srgb,var(--bad) 14%,transparent);color:var(--bad)}
+.chk{display:inline-block;font-family:var(--f-mono);font-size:.68rem;padding:1px 6px;border-radius:5px;background:var(--warn-bg);color:var(--warn-fg);white-space:nowrap;vertical-align:1px}
+
+/* Fichas de vídeo */
+.video{background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.vhead{background:var(--navy);color:#eaf6f1;padding:22px 22px 20px;display:grid;gap:10px}
+.vhead .eyebrow{color:var(--mint)}
+.vhead h3{font-size:clamp(1.3rem,3vw,1.7rem);color:#fff;font-weight:700}
+.vhead .why{color:#cfe5dc;max-width:70ch}
+.vmeta{display:flex;flex-wrap:wrap;gap:8px}
+.vmeta span{font-family:var(--f-mono);font-size:.74rem;padding:4px 9px;border-radius:999px;background:rgba(118,240,176,.12);color:#d9f7e8}
+.vbody{padding:22px;display:grid;gap:22px}
+.specs{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.spec{border:1px solid var(--line);border-radius:12px;padding:14px;display:grid;gap:4px;align-content:start}
+.spec .k{font-family:var(--f-mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.spec p{font-size:.93rem}
+.hooks{display:grid;gap:8px}
+.hooks li{background:var(--chip);color:var(--chip-fg);border-radius:10px;padding:10px 12px;list-style:none;font-weight:500}
+.hooks ol{margin:0;padding:0;display:grid;gap:8px}
+.script td:first-child{width:72px}
+.script td.vo{font-weight:600;font-size:.98rem}
+.script td.ost{font-family:var(--f-display);font-weight:600;color:var(--accent)}
+.script .shot{color:var(--muted);font-size:.9rem}
+.copyrow{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+button.copy{font-family:var(--f-body);font-weight:600;font-size:.88rem;border:1px solid var(--accent);color:var(--accent);background:transparent;border-radius:999px;padding:7px 14px;cursor:pointer}
+button.copy:hover{background:color-mix(in srgb,var(--accent) 10%,transparent)}
+button.copy:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.adcopy{border-left:3px solid var(--lime);padding:4px 0 4px 14px;display:grid;gap:6px}
+.adcopy p{font-size:.94rem;white-space:pre-line}
+
+.checklist{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.checklist div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;display:grid;gap:6px;align-content:start}
+.checklist p{font-size:.93rem;color:var(--muted)}
+
+.toc{display:flex;flex-wrap:wrap;gap:8px}
+.toc a{font-family:var(--f-mono);font-size:.78rem;text-decoration:none;padding:6px 11px;border:1px solid var(--line);border-radius:999px;color:var(--fg);background:var(--surface)}
+.toc a:hover{border-color:var(--accent)}
+
+footer{background:var(--navy);color:#cfe5dc;padding-block:28px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.9rem}
+footer b{color:#fff}
+
+@media (max-width:640px){
+  .script thead{display:none}
+  .script tr{display:grid;grid-template-columns:1fr;border-bottom:1px solid var(--line);padding:10px 0}
+  .script td{border:0;padding:3px 12px}
+  .script td:first-child{width:auto}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<header class="cover">
+  <div class="wrap">
+    <div class="brandrow">
+      <div class="logo">navy<span>.</span>marketing</div>
+      <div class="meta"><span>Cliente: Dingoos</span><span>02 · 12 · 2026</span><span class="deadline">Grabar esta semana</span></div>
+    </div>
+    <div class="eyebrow">Briefing creativo · Vídeos de diciembre</div>
+    <h1>Dingoos diciembre:<br><em>10 vídeos para quien ya tiene Australia en su 2027</em></h1>
+    <p class="lede">10 guiones con planos, hooks y textos en pantalla, listos para grabar en Australia. Esta vez no le hablamos a quien todavía se lo está pensando, sino a quien ya quiere irse y está decidiendo cuándo y con quién. El eje del mes: si te matriculas ahora, te quedas con el precio de 2026 y disfrutas de tu curso en 2027. Ningún vídeo pasa de 45 segundos.</p>
+    <nav class="toc" aria-label="Índice">
+      <a href="#publico">A quién le hablamos</a><a href="#retencion">Retención y lead</a><a href="#reglas">Reglas de grabación</a><a href="#v1">Vídeo 1</a><a href="#v2">Vídeo 2</a><a href="#v3">Vídeo 3</a><a href="#v4">Vídeo 4</a><a href="#v5">Vídeo 5</a><a href="#v6">Vídeo 6</a><a href="#v7">Vídeo 7</a><a href="#v8">Vídeo 8</a><a href="#v9">Vídeo 9</a><a href="#v10">Vídeo 10</a><a href="#entrega">Entrega</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section id="publico">
+  <div class="sec-head"><div class="eyebrow">A quién le hablamos</div><h2>Gente que ya quiere irse, no gente a la que convencer</h2>
+  <p>Cada vídeo abre con una situación concreta que solo reconoce quien está en ese punto. Si alguien no se ve reflejado en la primera frase, mejor: no deja un lead que luego no contesta. Quien sí se ve, se queda hasta el final.</p></div>
+  <div class="tablebox"><table>
+    <thead><tr><th>Vídeo</th><th>Quién lo ve</th><th>Qué tiene en la cabeza</th><th>Qué le decimos</th></tr></thead>
+    <tbody>
+      <tr><td><b>V1 · Precio 2026</b></td><td>Ya quiere Australia en 2027 y compara precios</td><td>"¿Cuánto cuesta y cuándo me conviene cerrarlo?"</td><td>Precios reales y por qué matricularse ahora y no en enero</td></tr>
+      <tr><td><b>V2 · Empieza con 1.000 AUD</b></td><td>Quiere ir, pero no tiene el curso entero ahorrado</td><td>"No puedo pagarlo todo de golpe."</td><td>Hay una escuela donde empiezas con 1.000 AUD y el resto lo pagas cada mes allí</td></tr>
+      <tr><td><b>V3 · Las 3 preguntas del guía</b></td><td>Quiere estudiar fuera y tiene Australia en la lista</td><td>"¿Por dónde empiezo?"</td><td>Las 3 respuestas que necesita para tener su propuesta. Es un curso, no un trabajo</td></tr>
+      <tr><td><b>V4 · Las 3 dudas que frenan</b></td><td>Ya conoce Dingoos (retargeting)</td><td>"Me apetece, pero algo me frena."</td><td>Precio, pago y visado, resueltos uno por uno</td></tr>
+      <tr><td><b>V5 · ¿Se acaba tu Work and Holiday?</b></td><td>Ya está en Australia con la W&amp;H (solo en español)</td><td>"Se me acaba la visa y no sé qué hacer."</td><td>Qué ha cambiado desde el 2 de octubre y sus dos caminos</td></tr>
+      <tr><td><b>V6 · Presupuesto real</b></td><td>Ya está decidiendo y quiere el número completo</td><td>"¿Cuánto me va a costar todo?"</td><td>Qué paga, qué no y cómo empezar con 1.000 AUD</td></tr>
+      <tr><td><b>V7 · Planifica tu 2027 (onshore)</b></td><td>Está en Australia y aún le quedan meses de W&amp;H</td><td>"Ya lo miraré más adelante."</td><td>Tres pasos para hacerlo hoy y en orden</td></tr>
+      <tr><td><b>V8 · Un día de clase</b></td><td>Quiere estudiar fuera y quiere imaginarse allí</td><td>"¿Cómo es de verdad?"</td><td>La escuela por dentro: clases, horario y precio desde</td></tr>
+      <tr><td><b>V9 · ¿Qué precio pago?</b></td><td>A punto de decidir, en prospección o retargeting</td><td>"Si voy en 2027, ¿me respetan el precio?"</td><td>Matrícula ahora = precio de 2026</td></tr>
+      <tr><td><b>V10 · 3 cosas que haría distinto</b></td><td>Ya quiere irse en 2027 y quiere hacerlo bien</td><td>"No quiero equivocarme."</td><td>Tres consejos reales de quien ya vive allí</td></tr>
+    </tbody></table></div>
+</section>
+
+<section id="retencion">
+  <div class="sec-head"><div class="eyebrow">Retención y lead</div><h2>Cómo conseguimos que lo vean hasta el final y dejen sus datos</h2></div>
+  <div class="cols">
+    <div class="panel"><h4>1 · El hook filtra</h4><p>La primera frase nombra una situación: "Si te vas a Australia en 2027…", "¿Estás en Australia con la Work and Holiday…?". Nunca "hola", ni presentarse, ni una frase genérica sobre viajar.</p></div>
+    <div class="panel"><h4>2 · Algo se mueve en el primer segundo</h4><p>El vídeo arranca con la talento ya hablando y haciendo algo: levanta un folio, gira el móvil hacia cámara, se acerca. Nunca un plano quieto de espera.</p></div>
+    <div class="panel"><h4>3 · Bucle abierto</h4><p>Anunciar una lista ("3 preguntas", "3 dudas") y llevar el contador en pantalla: 1/3, 2/3, 3/3. Quien empieza una lista quiere ver cómo acaba.</p></div>
+    <div class="panel"><h4>4 · La cifra se ve cuando se dice</h4><p>Cada precio aparece grande en pantalla en el mismo momento en que se dice, o escrito a mano en un folio delante de cámara. Siempre con "desde".</p></div>
+    <div class="panel"><h4>5 · Para quién no es</h4><p>Cada vídeo dice en voz alta para quién no es ("si Australia es un algún día, esto no es para ti"). Baja algo el volumen, pero sube mucho la calidad del lead.</p></div>
+    <div class="panel"><h4>6 · CTA completo</h4><p>Siempre tres partes: qué tocar ("Más información"), qué datos dejar (nivel de inglés, meses…) y qué recibe a cambio. Se dice señalando hacia abajo y se ve en pantalla.</p></div>
+  </div>
+</section>
+
+<section id="reglas">
+  <div class="sec-head"><div class="eyebrow">Reglas para todo el rodaje</div><h2>Checklist de grabación</h2></div>
+  <div class="checklist">
+    <div><h4>Formato</h4><p>Vertical 9:16, 4K a 30 fps (o 1080p si es lo que hay), luz natural de frente y micro de solapa, como en los vídeos de la Beca y de Black Friday. No usar el audio del móvil.</p></div>
+    <div><h4>Duración</h4><p>Entre 30 y 40 segundos, <b>nunca más de 45</b>. Se corta cuando termina la última palabra: nada de silencios ni planos de cierre largos.</p></div>
+    <div><h4>Hooks</h4><p>Grabar cada vídeo completo una vez y después <b>los 3 hooks por separado</b>, 2 tomas de cada uno. El hook se monta encima y salen 3 versiones por vídeo sin regrabar.</p></div>
+    <div><h4>Versión por país</h4><p>Solo España, Chile y México. Grabar una frase de entrada por país ("Si eres de México y Australia ya está en tu 2027…"). V5 y V7 no llevan país: son para quien ya está en Australia.</p></div>
+    <div><h4>Precios: dos tomas</h4><p>Cada frase con precio se graba dos veces: en <b>euros</b> para España y en <b>dólares australianos</b> para Chile y México. En el guion van las dos versiones. Nunca se mezclan las dos en una misma toma.</p></div>
+    <div><h4>Talento</h4><p><b>Talento A</b>: la chica que lleva años en Australia. <b>Talento B</b>: la chica con la camiseta de Dingoos. <b>Guía</b>: el chico de las videollamadas. <b>V5 y V7</b>: un Experto en Visas o un estudiante que haya pasado por el cambio de visado. <b>V8</b>: una estudiante que esté estudiando ahora en una escuela de Dingoos <span class="chk">confirmar quiénes</span>.</p></div>
+    <div><h4>Zona segura</h4><p>Nada importante en el 14 % superior ni en el 35 % inferior de la pantalla. Cara, cifras y contador en el centro.</p></div>
+    <div><h4>Ritmo y texto</h4><p>Cortar pausas y respiraciones. Un cambio de plano como mucho cada 3 s. Subtítulo palabra a palabra en el centro, en blanco y negrita, más las cifras clave en grande (columna "Texto en pantalla").</p></div>
+    <div><h4>Lo que no se dice</h4><p>Nada de reservar sin fecha ni de cambiar la fecha después. Ni "quedarte", "residencia" o "última oportunidad". Tampoco porcentajes de subida ni fechas límite. No se mencionan la Beca, los descuentos de Black Friday ni Perth. En los vídeos offshore (todos menos V5 y V7) no se habla de trabajar.</p></div>
+    <div><h4>Letra pequeña</h4><p>Todo vídeo con precios cierra con "Precios desde. Según condiciones de cada escuela" en pantalla. Las etiquetas <span class="chk">en amarillo</span> marcan datos que hay que confirmar antes de grabar.</p></div>
+  </div>
+</section>
+
+<!-- ===================== VÍDEO 1 ===================== -->
+<section id="v1">
+  <article class="video">
+    <div class="vhead">
+      <div class="eyebrow">Vídeo 1 · Consciente del producto · Precio 2026</div>
+      <h3>"No esperes a enero": matricúlate con el precio de 2026</h3>
+      <p class="why">Es el vídeo principal del mes. Le habla a quien ya ha decidido Australia para 2027 y le da una razón concreta para cerrarlo ahora: en enero las escuelas suelen actualizar precios. Los precios reales se escriben a mano delante de cámara, uno a uno.</p>
+      <div class="vmeta"><span>Talento A</span><span>Exterior (costa) + interior con folio</span><span>≈ 40 s</span><span>Tono: directo, de amiga que ya está allí</span></div>
+    </div>
+    <div class="vbody">
+      <div class="specs">
+        <div class="spec"><span class="k">Para quién</span><p>Ya quiere irse en 2027, ha mirado escuelas o agencias y compara precio y momento.</p></div>
+        <div class="spec"><span class="k">Objetivo del vídeo</span><p>Que se quede con dos ideas: "precio de 2026 si me matriculo ahora" y "24 semanas desde 2.900 € / 4.776 AUD".</p></div>
+        <div class="spec"><span class="k">Atrezo</span><p>Folio A4 en blanco y rotulador grueso. Escribe los tres precios mientras los dice.</p></div>
+      </div>
+      <div><h4>3 hooks para grabar (primeros 3 s)</h4>
+        <ol class="hooks">
+          <li>"Si te vas a Australia en 2027, no esperes a enero para matricularte."</li>
+          <li>"Esto es lo que cuesta estudiar en Australia en 2027 si te matriculas este mes." (levanta el folio)</li>
+          <li>"Si eres de [España / Chile / México] y Australia ya está en tu 2027, escucha esto." (una toma por país)</li>
+        </ol></div>
+      <div class="copyrow"><h4>Guion</h4><button class="copy" type="button" data-target="s1">Copiar guion</button></div>
+      <div class="tablebox"><table class="script" id="s1">
+        <thead><tr><th>Tiempo</th><th>Plano</th><th>Voz</th><th>Texto en pantalla</th></tr></thead>
+        <tbody>
+          <tr><td class="mono">0–3 s</td><td class="shot">Selfie caminando por la costa. Se para en seco y mira a cámara.</td><td class="vo">"Si te vas a Australia en 2027, no esperes a enero para matricularte."</td><td class="ost">¿AUSTRALIA EN 2027?</td></tr>
+          <tr><td class="mono">3–10 s</td><td class="shot">Sigue en la costa, plano más cerrado.</td><td class="vo">"En enero las escuelas suelen actualizar sus precios. Si te matriculas ahora, te quedas con el precio de 2026 y estudias en 2027."</td><td class="ost">MATRÍCULA AHORA = PRECIO 2026</td></tr>
+          <tr><td class="mono">10–18 s</td><td class="shot">Interior. Escribe cada precio en el folio mientras lo dice. Cámara cerca del papel.</td><td class="vo">España: "Mira: desde 120 euros a la semana. 24 semanas, desde 2.900. Un año entero, desde 4.350."<br>Chile y México: "Mira: desde 199 dólares australianos a la semana. 24 semanas, desde 4.776. Un año entero, desde 7.164."</td><td class="ost">DESDE 120 €/SEMANA · 24 SEM. 2.900 € · 1 AÑO 4.350 €<br>(Latam: 199 · 4.776 · 7.164 AUD)</td></tr>
+          <tr><td class="mono">18–23 s</td><td class="shot">B-roll: escuela, playa, compañeros.</td><td class="vo">"Y esas 24 semanas, sumando las vacaciones, son 8 o 9 meses viviendo aquí."</td><td class="ost">24 SEMANAS = 8–9 MESES EN AUSTRALIA</td></tr>
+          <tr><td class="mono">23–28 s</td><td class="shot">B-roll: videollamada con el guía. Vuelve a ella.</td><td class="vo">"La asesoría y el trámite del visado no te los cobramos: a Dingoos le pagan las escuelas."</td><td class="ost">ASESORÍA + TRÁMITE: 0</td></tr>
+          <tr><td class="mono">28–33 s</td><td class="shot">Ella, plano fijo, más seria.</td><td class="vo">"Eso sí: si Australia es un 'algún día', esto no es para ti. Si ya está en tu 2027, sí."</td><td class="ost">SOLO SI YA ESTÁ EN TU 2027</td></tr>
+          <tr><td class="mono">33–40 s</td><td class="shot">Señala hacia abajo. Inserto del móvil con el formulario.</td><td class="vo">"Toca 'Más información', dinos tu nivel de inglés y cuántos meses quieres estudiar, y tu guía te manda tu curso con precio de 2026."</td><td class="ost">PIDE TU CURSO CON PRECIO 2026 · Precios desde. Según condiciones de cada escuela</td></tr>
+        </tbody></table></div>
+    </div>
+  </article>
+</section>
+
+<!-- ===================== VÍDEO 2 ===================== -->
+<section id="v2">
+  <article class="video">
+    <div class="vhead">
+      <div class="eyebrow">Vídeo 2 · Consciente de la solución · Empieza con 1.000 AUD</div>
+      <h3>"No hace falta tener todo el curso ahorrado"</h3>
+      <p class="why">Ataca el freno más habitual de quien ya quiere irse: pagarlo todo de golpe. Hay una escuela en la que te matriculas con 1.000 AUD y el resto se paga cada mes ya en Australia. Siempre se dice que es una escuela concreta, nunca como algo general.</p>
+      <div class="vmeta"><span>Talento B</span><span>Interior + campus de la escuela</span><span>≈ 33 s</span><span>Tono: explicativo y tranquilo</span></div>
+    </div>
+    <div class="vbody">
+      <div class="specs">
+        <div class="spec"><span class="k">Para quién</span><p>Quiere estudiar en Australia en 2027 y le frena tener que pagar todo el curso antes de irse.</p></div>
+        <div class="spec"><span class="k">Objetivo del vídeo</span><p>Que recuerde "empiezo con 1.000 AUD y el resto lo pago allí, cada mes".</p></div>
+        <div class="spec"><span class="k">Confirmar antes de grabar</span><p><span class="chk">qué escuela es</span> <span class="chk">para qué cursos y ciudades</span> <span class="chk">si con los 1.000 AUD queda asegurado el precio de 2026</span></p></div>
+      </div>
+      <div><h4>3 hooks para grabar</h4>
+        <ol class="hooks">
+          <li>"Puedes empezar tu curso en Australia con 1.000 dólares australianos. Te explico cómo."</li>
+          <li>"Lo que más frena para venir a Australia no es el inglés. Es pagarlo todo de golpe."</li>
+          <li>"¿Quieres estudiar en Australia en 2027 pero no tienes el curso entero ahorrado? Mira esto."</li>
+        </ol></div>
+      <div class="copyrow"><h4>Guion</h4><button class="copy" type="button" data-target="s2">Copiar guion</button></div>
+      <div class="tablebox"><table class="script" id="s2">
+        <thead><tr><th>Tiempo</th><th>Plano</th><th>Voz</th><th>Texto en pantalla</th></tr></thead>
+        <tbody>
+          <tr><td class="mono">0–3 s</td><td class="shot">Selfie. Levanta un folio con "1.000 AUD" escrito en grande.</td><td class="vo">"Puedes empezar tu curso en Australia con 1.000 dólares australianos. Te explico cómo."</td><td class="ost">EMPIEZA CON 1.000 AUD</td></tr>
+          <tr><td class="mono">3–9 s</td><td class="shot">Baja el folio. Plano medio.</td><td class="vo">España: "Hay una escuela con la que trabajamos en la que te matriculas con 1.000 dólares australianos, unos 615 euros…"<br>Chile y México: "Hay una escuela con la que trabajamos en la que te matriculas con 1.000 dólares australianos…"</td><td class="ost">MATRÍCULA: 1.000 AUD<br>(España: ≈ 615 €)</td></tr>
+          <tr><td class="mono">9–15 s</td><td class="shot">B-roll: campus o aula de la escuela.</td><td class="vo">"…y el resto del curso lo pagas cada mes, cuando ya estás aquí en Australia."</td><td class="ost">EL RESTO, CADA MES EN AUSTRALIA</td></tr>
+          <tr><td class="mono">15–20 s</td><td class="shot">Gráfico de línea de tiempo: HOY → EN AUSTRALIA → 2027. Ella en off.</td><td class="vo">"Te matriculas ahora y disfrutas de tu curso en 2027."</td><td class="ost">HOY: 1.000 AUD · EN AUSTRALIA: EL RESTO · 2027: TU CURSO</td></tr>
+          <tr><td class="mono">20–26 s</td><td class="shot">Vuelve a ella, plano fijo, tono honesto.</td><td class="vo">"Ojo: no es en todas las escuelas ni para todos los cursos. Por eso tu guía te dice si encaja con lo que quieres estudiar."</td><td class="ost">UNA ESCUELA · CONSULTA CONDICIONES</td></tr>
+          <tr><td class="mono">26–33 s</td><td class="shot">Señala hacia abajo. Inserto del formulario.</td><td class="vo">"Toca 'Más información', dinos qué quieres estudiar y cuántos meses, y tu guía te cuenta las condiciones. La asesoría no te cuesta nada."</td><td class="ost">PREGUNTA LAS CONDICIONES · En una de nuestras escuelas</td></tr>
+        </tbody></table></div>
+    </div>
+  </article>
+</section>
+
+<!-- ===================== VÍDEO 3 ===================== -->
+<section id="v3">
+  <article class="video">
+    <div class="vhead">
+      <div class="eyebrow">Vídeo 3 · Consciente de la solución · Filtro</div>
+      <h3>"Las 3 preguntas que hago en la primera llamada"</h3>
+      <p class="why">El guía habla como experto y deja claro que esto es estudiar: con clases, horario y escuela. Quien busca otra cosa no se reconoce y no deja sus datos. Quien sí, llega a la llamada con las respuestas preparadas.</p>
+      <div class="vmeta"><span>Guía</span><span>Escritorio con portátil (el set de las videollamadas)</span><span>≈ 36 s</span><span>Tono: experto cercano</span></div>
+    </div>
+    <div class="vbody">
+      <div class="specs">
+        <div class="spec"><span class="k">Para quién</span><p>Quiere estudiar fuera, Australia está en su lista y no sabe por dónde empezar.</p></div>
+        <div class="spec"><span class="k">Objetivo del vídeo</span><p>Que deje el lead con las tres respuestas en la cabeza: qué estudiar, su nivel y cuántos meses.</p></div>
+        <div class="spec"><span class="k">Importante</span><p>No se menciona el trabajo en ningún momento, ni en voz ni en imagen. Es el vídeo que filtra mejor en México.</p></div>
+      </div>
+      <div><h4>3 hooks para grabar</h4>
+        <ol class="hooks">
+          <li>"Estas son las 3 preguntas que hago en la primera llamada a quien quiere estudiar en Australia."</li>
+          <li>"Si no sabes contestar estas 3 preguntas, todavía no estás listo para Australia."</li>
+          <li>"Lo primero que te pregunto no es a qué ciudad quieres ir."</li>
+        </ol></div>
+      <div class="copyrow"><h4>Guion</h4><button class="copy" type="button" data-target="s3">Copiar guion</button></div>
+      <div class="tablebox"><table class="script" id="s3">
+        <thead><tr><th>Tiempo</th><th>Plano</th><th>Voz</th><th>Texto en pantalla</th></tr></thead>
+        <tbody>
+          <tr><td class="mono">0–3 s</td><td class="shot">Guía en su escritorio, gira la silla hacia cámara.</td><td class="vo">"Estas son las 3 preguntas que hago en la primera llamada a quien quiere estudiar en Australia."</td><td class="ost">3 PREGUNTAS ANTES DE IRTE</td></tr>
+          <tr><td class="mono">3–5 s</td><td class="shot">Mismo plano, se acerca.</td><td class="vo">"Y la tercera es la que más cambia el precio."</td><td class="ost">(contador vacío: 0/3)</td></tr>
+          <tr><td class="mono">5–12 s</td><td class="shot">Cuenta con los dedos. Inserto: aula con estudiantes en clase.</td><td class="vo">"Una: ¿qué quieres estudiar? ¿Inglés o un curso profesional? Porque esto es un curso, con clases, horario y escuela."</td><td class="ost">1/3 · ¿QUÉ QUIERES ESTUDIAR?</td></tr>
+          <tr><td class="mono">12–17 s</td><td class="shot">Vuelve al guía.</td><td class="vo">"Dos: ¿qué nivel de inglés tienes hoy? Con eso sé por dónde empiezas."</td><td class="ost">2/3 · TU NIVEL DE INGLÉS</td></tr>
+          <tr><td class="mono">17–25 s</td><td class="shot">Inserto: pantalla del portátil con una tabla de duraciones.</td><td class="vo">España: "Tres: ¿cuántos meses quieres estar? Por ejemplo, 24 semanas de curso, que con las vacaciones son 8 o 9 meses aquí, salen desde 2.900 euros."<br>Chile y México: "…salen desde 4.776 dólares australianos."</td><td class="ost">3/3 · ¿CUÁNTOS MESES? · 24 SEMANAS DESDE 2.900 € (Latam: 4.776 AUD)</td></tr>
+          <tr><td class="mono">25–30 s</td><td class="shot">Guía a cámara.</td><td class="vo">"Con esas tres respuestas te propongo escuela, ciudad y precio. Y si te matriculas ahora, es el precio de 2026, aunque estudies en 2027."</td><td class="ost">PRECIO 2026 · ESTUDIAS EN 2027</td></tr>
+          <tr><td class="mono">30–36 s</td><td class="shot">Señala hacia abajo. Inserto del formulario.</td><td class="vo">"Si ya tienes tus tres respuestas, toca 'Más información' y dínoslas. Te preparamos la propuesta sin coste."</td><td class="ost">¿TIENES TUS 3 RESPUESTAS? · Precios desde. Según condiciones de cada escuela</td></tr>
+        </tbody></table></div>
+    </div>
+  </article>
+</section>
+
+<!-- ===================== VÍDEO 4 ===================== -->
+<section id="v4">
+  <article class="video">
+    <div class="vhead">
+      <div class="eyebrow">Vídeo 4 · Muy consciente · Retargeting</div>
+      <h3>"Las 3 dudas que frenan a quien quiere venir a Australia"</h3>
+      <p class="why">Para quien ya conoce Dingoos. No hace falta presentar nada: se resuelven, una por una, las tres dudas que más frenan (precio, pago y visado) y se le da el motivo para decidir ahora. Nunca se dice lo que hizo la persona: nada de "viste", "nos escribiste" o "no contestaste".</p>
+      <div class="vmeta"><span>Talento A + inserto del Guía</span><span>Exterior + videollamada</span><span>≈ 39 s</span><span>Tono: cercano y resolutivo</span></div>
+    </div>
+    <div class="vbody">
+      <div class="specs">
+        <div class="spec"><span class="k">Para quién</span><p>Ha visitado la web o el perfil de Instagram de Dingoos y todavía no ha dado el paso.</p></div>
+        <div class="spec"><span class="k">Objetivo del vídeo</span><p>Quitar la duda que le frena y que pida su presupuesto de 2026.</p></div>
+        <div class="spec"><span class="k">Confirmar antes de grabar</span><p><span class="chk">datos de la escuela de 1.000 AUD (como en V2)</span></p></div>
+      </div>
+      <div><h4>3 hooks para grabar</h4>
+        <ol class="hooks">
+          <li>"El Black Friday terminó. Tu plan de Australia, no."</li>
+          <li>"Casi todo el que quiere venir a Australia se frena por una de estas 3 dudas."</li>
+          <li>"Si Australia ya está en tu 2027, este mes todavía cuenta."</li>
+        </ol></div>
+      <div class="copyrow"><h4>Guion</h4><button class="copy" type="button" data-target="s4">Copiar guion</button></div>
+      <div class="tablebox"><table class="script" id="s4">
+        <thead><tr><th>Tiempo</th><th>Plano</th><th>Voz</th><th>Texto en pantalla</th></tr></thead>
+        <tbody>
+          <tr><td class="mono">0–3 s</td><td class="shot">Selfie en exterior. Entra en plano de un paso.</td><td class="vo">"Casi todo el que quiere venir a Australia se frena por una de estas 3 dudas."</td><td class="ost">3 DUDAS QUE FRENAN</td></tr>
+          <tr><td class="mono">3–6 s</td><td class="shot">Mismo plano.</td><td class="vo">"Y las tres tienen respuesta."</td><td class="ost">(contador: 0/3)</td></tr>
+          <tr><td class="mono">6–13 s</td><td class="shot">Cuenta con los dedos. Inserto: folio con el precio.</td><td class="vo">España: "Una: el precio. Si te matriculas ahora, te quedas con el de 2026. Por ejemplo, 24 semanas desde 2.900 euros."<br>Chile y México: "…24 semanas desde 4.776 dólares australianos."</td><td class="ost">1/3 · PRECIO 2026 · 24 SEM. DESDE 2.900 € (Latam: 4.776 AUD)</td></tr>
+          <tr><td class="mono">13–20 s</td><td class="shot">B-roll: escuela o campus.</td><td class="vo">"Dos: pagarlo todo de golpe. Hay una escuela en la que empiezas con 1.000 dólares australianos y el resto lo pagas cada mes aquí."</td><td class="ost">2/3 · EMPIEZA CON 1.000 AUD</td></tr>
+          <tr><td class="mono">20–28 s</td><td class="shot">Inserto: videollamada con el guía.</td><td class="vo">"Tres: el visado. El trámite lo hacen nuestros expertos y no te lo cobramos, porque a Dingoos le pagan las escuelas. La tasa oficial sí va aparte."</td><td class="ost">3/3 · TRÁMITE DEL VISADO: 0 · Tasa oficial aparte</td></tr>
+          <tr><td class="mono">28–33 s</td><td class="shot">Vuelve a ella, plano fijo.</td><td class="vo">"Y si tu duda es otra, también te la resolvemos antes de que decidas nada."</td><td class="ost">¿OTRA DUDA?</td></tr>
+          <tr><td class="mono">33–39 s</td><td class="shot">Señala hacia abajo. Inserto del formulario.</td><td class="vo">"Toca 'Más información', dinos qué te falta por resolver y tu guía te manda tu presupuesto de 2026. Sin compromiso."</td><td class="ost">PIDE TU PRESUPUESTO 2026 · Precios desde. Según condiciones de cada escuela</td></tr>
+        </tbody></table></div>
+    </div>
+  </article>
+</section>
+
+<!-- ===================== VÍDEO 5 ===================== -->
+<section id="v5">
+  <article class="video">
+    <div class="vhead">
+      <div class="eyebrow">Vídeo 5 · Onshore · Solo en español</div>
+      <h3>"¿Se acaba tu Work and Holiday? Esto ha cambiado"</h3>
+      <p class="why">Este público sabe perfectamente cuál es su problema. No hay que explicárselo: hay que nombrarlo en el primer segundo, decirle qué ha cambiado desde el 2 de octubre y ordenarle los dos caminos que tiene.</p>
+      <div class="vmeta"><span>Experto en Visas o estudiante <span class="chk">confirmar quién</span></span><span>Ciudad australiana reconocible (no Perth)</span><span>≈ 36 s</span><span>Tono: claro, sin alarmismo</span></div>
+    </div>
+    <div class="vbody">
+      <div class="specs">
+        <div class="spec"><span class="k">Para quién</span><p>Está en Australia con la Work and Holiday, se le acaba en los próximos meses y quiere seguir.</p></div>
+        <div class="spec"><span class="k">Objetivo del vídeo</span><p>Que entienda que el cambio de octubre le afecta y que pida que le revisen sus fechas.</p></div>
+        <div class="spec"><span class="k">Lo que no se dice</span><p>Ni "quedarte", ni "residencia", ni promesas de que le aprueben el visado.</p></div>
+      </div>
+      <div><h4>3 hooks para grabar</h4>
+        <ol class="hooks">
+          <li>"¿Estás en Australia con la Work and Holiday y se te acaba? Esto ha cambiado."</li>
+          <li>"Desde el 2 de octubre ya no puedes hacer esto desde dentro de Australia."</li>
+          <li>"Segundo año o visado de estudiante: te explico cuál te conviene."</li>
+        </ol></div>
+      <div class="copyrow"><h4>Guion</h4><button class="copy" type="button" data-target="s5">Copiar guion</button></div>
+      <div class="tablebox"><table class="script" id="s5">
+        <thead><tr><th>Tiempo</th><th>Plano</th><th>Voz</th><th>Texto en pantalla</th></tr></thead>
+        <tbody>
+          <tr><td class="mono">0–3 s</td><td class="shot">Selfie en la calle, ciudad reconocible al fondo.</td><td class="vo">"¿Estás en Australia con la Work and Holiday y se te acaba? Esto ha cambiado."</td><td class="ost">¿SE ACABA TU WORK AND HOLIDAY?</td></tr>
+          <tr><td class="mono">3–10 s</td><td class="shot">Plano medio, más cerca.</td><td class="vo">"Desde el 2 de octubre, con una Work and Holiday ya no puedes pedir el visado de estudiante sin salir de Australia. Hay que pedirlo desde fuera."</td><td class="ost">DESDE EL 2/10: SE PIDE DESDE FUERA</td></tr>
+          <tr><td class="mono">10–17 s</td><td class="shot">Cuenta con los dedos. Gráfico de bifurcación.</td><td class="vo">"Así que tienes dos caminos. Uno: el segundo año de Work and Holiday, si has hecho el trabajo específico que te piden."</td><td class="ost">CAMINO 1 · SEGUNDO AÑO W&amp;H</td></tr>
+          <tr><td class="mono">17–23 s</td><td class="shot">Mismo gráfico, se ilumina la otra rama.</td><td class="vo">"Dos: el visado de estudiante, planificando bien cuándo sales y cuándo lo pides."</td><td class="ost">CAMINO 2 · VISADO DE ESTUDIANTE</td></tr>
+          <tr><td class="mono">23–29 s</td><td class="shot">Vuelve a cámara, plano fijo.</td><td class="vo">"Cuál te conviene depende de tus fechas, y un error ahí te puede descuadrar todo el plan."</td><td class="ost">DEPENDE DE TUS FECHAS</td></tr>
+          <tr><td class="mono">29–36 s</td><td class="shot">Señala hacia abajo. Inserto del formulario.</td><td class="vo">"Toca 'Más información', dime cuándo termina tu visado y qué quieres hacer después, y vemos tus opciones. Gratis y sin compromiso."</td><td class="ost">REVISAMOS TUS FECHAS · GRATIS</td></tr>
+        </tbody></table></div>
+    </div>
+  </article>
+</section>
+
+
+<!-- ===================== VÍDEO 6 ===================== -->
+<section id="v6">
+  <article class="video">
+    <div class="vhead">
+      <div class="eyebrow">Vídeo 6 · Consciente del producto · Presupuesto real</div>
+      <h3>"Le pregunto al guía cuánto cuesta de verdad"</h3>
+      <p class="why">Formato "le pregunto a un experto": la talento pregunta lo que pensaría cualquiera que ya está decidiendo y el guía responde con números. Una tabla se va rellenando en pantalla con lo que paga el estudiante y lo que no. Transmite transparencia, que es lo que más pesa en quien ya está comparando.</p>
+      <div class="vmeta"><span>Talento B + Guía</span><span>Videollamada grabada + pantalla partida</span><span>≈ 38 s</span><span>Tono: conversación</span></div>
+    </div>
+    <div class="vbody">
+      <div class="specs"><div class="spec"><span class="k">Para quién</span><p>Ya tiene la decisión medio tomada y le falta saber el número completo.</p></div><div class="spec"><span class="k">Objetivo del vídeo</span><p>Que vea qué se paga, qué no y que pida su presupuesto con precio de 2026.</p></div><div class="spec"><span class="k">Montaje</span><p>Pantalla partida: arriba la videollamada, abajo una tabla que se va rellenando. "0" en verde y "lo pagas tú" en blanco. No se dicen importes que no estén confirmados.</p></div></div>
+      <div><h4>3 hooks para grabar</h4>
+        <ol class="hooks"><li>"Le he preguntado a un guía de Dingoos cuánto cuesta de verdad estudiar 24 semanas en Australia en 2027."</li><li>"¿Cuánto cuesta estudiar en Australia en 2027? Se lo pregunto a alguien que lo organiza cada día."</li><li>"Presupuesto real para estudiar en Australia en 2027. Sin letra pequeña."</li></ol></div>
+      <div class="copyrow"><h4>Guion</h4><button class="copy" type="button" data-target="s6">Copiar guion</button></div>
+      <div class="tablebox"><table class="script" id="s6">
+        <thead><tr><th>Tiempo</th><th>Plano</th><th>Voz</th><th>Texto en pantalla</th></tr></thead>
+        <tbody><tr><td class="mono">0–3 s</td><td class="shot">Talento B con el portátil y la llamada ya abierta.</td><td class="vo">"Le he preguntado a un guía de Dingoos cuánto cuesta de verdad estudiar 24 semanas en Australia en 2027."</td><td class="ost">¿CUÁNTO CUESTA DE VERDAD?</td></tr><tr><td class="mono">3–10 s</td><td class="shot">Guía en la llamada. Abajo se rellena la primera fila.</td><td class="vo">España: GUÍA: "El curso de 24 semanas sale desde 2.900 euros si te matriculas ahora, con el precio de 2026."<br>Chile y México: "…desde 4.776 dólares australianos…"</td><td class="ost">Curso 24 semanas: desde 2.900 € (Latam: 4.776 AUD)</td></tr><tr><td class="mono">10–15 s</td><td class="shot">Igual. Dos filas con check verde.</td><td class="vo">GUÍA: "La asesoría y el trámite del visado no te los cobramos. A nosotros nos pagan las escuelas."</td><td class="ost">Asesoría 0 · Trámite del visado 0</td></tr><tr><td class="mono">15–21 s</td><td class="shot">Igual. Tres filas en blanco.</td><td class="vo">GUÍA: "Aparte pagas el seguro médico obligatorio, la tasa oficial del visado y el vuelo."</td><td class="ost">Seguro médico · Tasa del visado · Vuelo: lo pagas tú</td></tr><tr><td class="mono">21–28 s</td><td class="shot">Talento B pregunta a cámara. Corte al guía.</td><td class="vo">TALENTO B: "¿Y si no lo tengo todo ahorrado?" GUÍA: "Hay una escuela en la que empiezas con 1.000 dólares australianos y el resto lo pagas cada mes aquí."</td><td class="ost">EMPIEZA CON 1.000 AUD (en una escuela)</td></tr><tr><td class="mono">28–32 s</td><td class="shot">Talento B a cámara.</td><td class="vo">"Y esas 24 semanas, sumando las vacaciones, son 8 o 9 meses en Australia."</td><td class="ost">24 SEMANAS = 8–9 MESES</td></tr><tr><td class="mono">32–39 s</td><td class="shot">Señala hacia abajo. Inserto del formulario.</td><td class="vo">"Si quieres el tuyo, toca 'Más información', dinos tu nivel de inglés y cuántos meses, y te lo preparan con precio de 2026."</td><td class="ost">PIDE TU PRESUPUESTO 2026 · Precios desde. Según condiciones de cada escuela</td></tr></tbody></table></div>
+    </div>
+  </article>
+</section>
+
+<!-- ===================== VÍDEO 7 ===================== -->
+<section id="v7">
+  <article class="video">
+    <div class="vhead">
+      <div class="eyebrow">Vídeo 7 · Onshore · Solo en español · Planifica</div>
+      <h3>"Si quieres seguir en Australia en 2027, planifícalo ya"</h3>
+      <p class="why">Es el segundo claim de Marina ("Planifica ya tu futuro en Australia") convertido en tres pasos. Le habla a quien todavía tiene meses de visado por delante, antes de que le entren las prisas, y le da un orden claro.</p>
+      <div class="vmeta"><span>Experto en Visas o estudiante <span class="chk">confirmar quién</span></span><span>Exterior en ciudad australiana (no Perth)</span><span>≈ 36 s</span><span>Tono: práctico</span></div>
+    </div>
+    <div class="vbody">
+      <div class="specs"><div class="spec"><span class="k">Para quién</span><p>Está en Australia con la Work and Holiday, le quedan meses y quiere seguir en 2027.</p></div><div class="spec"><span class="k">Objetivo del vídeo</span><p>Que haga hoy la cuenta de sus fechas y nos la pida revisar.</p></div><div class="spec"><span class="k">Lo que no se dice</span><p>Ni "quedarte", ni "residencia", ni promesas de que le aprueben el visado.</p></div></div>
+      <div><h4>3 hooks para grabar</h4>
+        <ol class="hooks"><li>"Si quieres seguir en Australia en 2027, esto lo tienes que planificar ya."</li><li>"¿Se te acaba la Work and Holiday en unos meses y aún no sabes qué visado viene después? Haz esto hoy."</li><li>"Tres cosas que tienes que tener claras antes de que se acabe tu Work and Holiday."</li></ol></div>
+      <div class="copyrow"><h4>Guion</h4><button class="copy" type="button" data-target="s7">Copiar guion</button></div>
+      <div class="tablebox"><table class="script" id="s7">
+        <thead><tr><th>Tiempo</th><th>Plano</th><th>Voz</th><th>Texto en pantalla</th></tr></thead>
+        <tbody><tr><td class="mono">0–3 s</td><td class="shot">Selfie caminando. Se para y mira a cámara.</td><td class="vo">"Si quieres seguir en Australia en 2027, esto lo tienes que planificar ya."</td><td class="ost">PLANIFICA TU 2027 EN AUSTRALIA</td></tr><tr><td class="mono">3–8 s</td><td class="shot">Mismo plano, más cerca.</td><td class="vo">"No lo dejes para cuando te queden semanas. Hay tres cosas que tienes que tener claras."</td><td class="ost">3 PASOS (contador 0/3)</td></tr><tr><td class="mono">8–13 s</td><td class="shot">Inserto: calendario en el móvil con una fecha marcada.</td><td class="vo">"Una: la fecha exacta en que termina tu visado."</td><td class="ost">1/3 · TU FECHA DE FIN</td></tr><tr><td class="mono">13–20 s</td><td class="shot">Vuelve a cámara. Gráfico de bifurcación.</td><td class="vo">"Dos: qué quieres hacer después. Un segundo año de Work and Holiday, si has hecho el trabajo específico, o estudiar."</td><td class="ost">2/3 · ¿SEGUNDO AÑO O ESTUDIAR?</td></tr><tr><td class="mono">20–28 s</td><td class="shot">Plano fijo.</td><td class="vo">"Tres: si eliges estudiar, desde el 2 de octubre el visado de estudiante se pide desde fuera de Australia. Así que hay que planificar bien la salida."</td><td class="ost">3/3 · SE PIDE DESDE FUERA</td></tr><tr><td class="mono">28–36 s</td><td class="shot">Señala hacia abajo. Inserto del formulario.</td><td class="vo">"Toca 'Más información', contesta dos preguntas y tu guía te dice qué camino tiene más sentido y en qué orden. Gratis."</td><td class="ost">TU PLAN, PASO A PASO · GRATIS</td></tr></tbody></table></div>
+    </div>
+  </article>
+</section>
+
+<!-- ===================== VÍDEO 8 ===================== -->
+<section id="v8">
+  <article class="video">
+    <div class="vhead">
+      <div class="eyebrow">Vídeo 8 · Consciente de la solución · Esto es estudiar</div>
+      <h3>"Así es un día de clase en Australia"</h3>
+      <p class="why">Formato "un día conmigo", muy nativo de Reels. Enseña la escuela por dentro y deja claro que esto es un curso, con clases y horario. Hace de filtro (quien busca otra cosa se va) y genera deseo en quien ya quiere estudiar. Termina con el precio desde.</p>
+      <div class="vmeta"><span>Estudiante actual de una escuela de Dingoos <span class="chk">confirmar quién</span></span><span>Escuela + alrededores</span><span>≈ 37 s</span><span>Tono: vlog natural</span></div>
+    </div>
+    <div class="vbody">
+      <div class="specs"><div class="spec"><span class="k">Para quién</span><p>Quiere estudiar fuera, tiene Australia en la lista y quiere imaginarse allí.</p></div><div class="spec"><span class="k">Objetivo del vídeo</span><p>Que se vea en la escuela y pida su curso.</p></div><div class="spec"><span class="k">Confirmar antes de grabar</span><p><span class="chk">horario real de clase</span> <span class="chk">permiso de la escuela para grabar</span> <span class="chk">permiso de compañeros que salgan</span></p></div></div>
+      <div><h4>3 hooks para grabar</h4>
+        <ol class="hooks"><li>"Así es un día de clase de inglés en Australia."</li><li>"Te enseño mi escuela en Australia en 30 segundos."</li><li>"Esto es lo que haces de verdad cuando vienes a estudiar a Australia."</li></ol></div>
+      <div class="copyrow"><h4>Guion</h4><button class="copy" type="button" data-target="s8">Copiar guion</button></div>
+      <div class="tablebox"><table class="script" id="s8">
+        <thead><tr><th>Tiempo</th><th>Plano</th><th>Voz</th><th>Texto en pantalla</th></tr></thead>
+        <tbody><tr><td class="mono">0–3 s</td><td class="shot">Selfie entrando por la puerta de la escuela.</td><td class="vo">"Así es un día de clase de inglés en Australia."</td><td class="ost">UN DÍA DE CLASE EN AUSTRALIA</td></tr><tr><td class="mono">3–8 s</td><td class="shot">Pasillo y recepción, cámara en mano.</td><td class="vo">"Entro a las [hora real]. Mis compañeros son de todas partes del mundo."</td><td class="ost">[HORA REAL] · ENTRADA</td></tr><tr><td class="mono">8–14 s</td><td class="shot">Aula: profesor y pizarra, compañeros participando.</td><td class="vo">"Las clases son en grupo, con profesor y horario fijo. Esto es un curso de verdad, no unas vacaciones."</td><td class="ost">CLASES · HORARIO · ESCUELA</td></tr><tr><td class="mono">14–19 s</td><td class="shot">Descanso: patio o cafetería con compañeros.</td><td class="vo">"En el descanso es cuando más inglés hablas, porque no te queda otra."</td><td class="ost">[HORA REAL] · DESCANSO</td></tr><tr><td class="mono">19–25 s</td><td class="shot">Tarde: playa, parque o ciudad.</td><td class="vo">"Y por la tarde, Australia. Esto entra en el plan."</td><td class="ost">Y POR LA TARDE…</td></tr><tr><td class="mono">25–31 s</td><td class="shot">Vuelve a ella, plano fijo.</td><td class="vo">España: "Estudiar aquí sale desde 120 euros a la semana si te matriculas ahora, con el precio de 2026."<br>Chile y México: "…desde 199 dólares australianos a la semana…"</td><td class="ost">DESDE 120 €/SEMANA (Latam: 199 AUD) · PRECIO 2026</td></tr><tr><td class="mono">31–37 s</td><td class="shot">Señala hacia abajo. Inserto del formulario.</td><td class="vo">"Si quieres que este sea tu 2027, toca 'Más información', dinos tu nivel de inglés y cuántos meses, y tu guía te manda tu curso."</td><td class="ost">TU CURSO PARA 2027 · Precios desde. Según condiciones de cada escuela</td></tr></tbody></table></div>
+    </div>
+  </article>
+</section>
+
+<!-- ===================== VÍDEO 9 ===================== -->
+<section id="v9">
+  <article class="video">
+    <div class="vhead">
+      <div class="eyebrow">Vídeo 9 · Muy consciente · Respuesta a una pregunta</div>
+      <h3>"Si me matriculo ahora y voy en 2027, ¿qué precio pago?"</h3>
+      <p class="why">Formato de respuesta a comentario: arriba aparece la pregunta como pegatina y la talento la responde. Es la duda exacta de quien está a punto de decidir, así que sirve para prospección templada y para retargeting.</p>
+      <div class="vmeta"><span>Talento B</span><span>Interior, plano selfie</span><span>≈ 33 s</span><span>Tono: respuesta rápida y clara</span></div>
+    </div>
+    <div class="vbody">
+      <div class="specs"><div class="spec"><span class="k">Para quién</span><p>Quiere ir en 2027 y duda si le conviene matricularse ya.</p></div><div class="spec"><span class="k">Objetivo del vídeo</span><p>Dejar clara la mecánica: matrícula ahora = precio de 2026, aunque estudie en 2027.</p></div><div class="spec"><span class="k">Importante</span><p>Usar como pegatina una pregunta real de comentarios o de un mensaje <span class="chk">buscar una real</span>. No se dice ninguna fecha límite.</p></div></div>
+      <div><h4>3 hooks para grabar</h4>
+        <ol class="hooks"><li>(Con la pegatina en pantalla) "Respondo a esta pregunta, porque la respuesta te puede ahorrar dinero."</li><li>"Si te matriculas ahora y estudias en 2027, ¿pagas el precio de 2026 o el de 2027?"</li><li>"Sí, puedes matricularte ahora y estudiar en 2027. Te explico qué pasa con el precio."</li></ol></div>
+      <div class="copyrow"><h4>Guion</h4><button class="copy" type="button" data-target="s9">Copiar guion</button></div>
+      <div class="tablebox"><table class="script" id="s9">
+        <thead><tr><th>Tiempo</th><th>Plano</th><th>Voz</th><th>Texto en pantalla</th></tr></thead>
+        <tbody><tr><td class="mono">0–3 s</td><td class="shot">Selfie. Pegatina de la pregunta arriba.</td><td class="vo">"Si te matriculas ahora y estudias en 2027, ¿pagas el precio de 2026 o el de 2027?"</td><td class="ost">[PEGATINA: pregunta real]</td></tr><tr><td class="mono">3–9 s</td><td class="shot">Plano más cerrado.</td><td class="vo">"Si completas la matrícula ahora, te quedas con el precio de 2026, aunque el curso empiece en 2027."</td><td class="ost">MATRÍCULA AHORA = PRECIO 2026</td></tr><tr><td class="mono">9–13 s</td><td class="shot">Mismo plano, gesto de "ojo".</td><td class="vo">"Y en enero las escuelas suelen actualizar precios. Por eso este mes importa."</td><td class="ost">EN ENERO SUELEN SUBIR</td></tr><tr><td class="mono">13–20 s</td><td class="shot">Inserto: folio con los precios escritos.</td><td class="vo">España: "Hoy, 24 semanas salen desde 2.900 euros y un año entero desde 4.350."<br>Chile y México: "…desde 4.776 dólares australianos… desde 7.164."</td><td class="ost">24 SEM. DESDE 2.900 € · 1 AÑO DESDE 4.350 € (Latam: 4.776 · 7.164 AUD)</td></tr><tr><td class="mono">20–26 s</td><td class="shot">Vuelve a ella.</td><td class="vo">"Y si te frena pagarlo de golpe, hay una escuela en la que empiezas con 1.000 dólares australianos y el resto lo pagas cada mes aquí."</td><td class="ost">EMPIEZA CON 1.000 AUD (en una escuela)</td></tr><tr><td class="mono">26–33 s</td><td class="shot">Señala hacia abajo. Inserto del formulario.</td><td class="vo">"Toca 'Más información', dinos qué curso y cuántos meses, y tu guía te confirma el precio de 2026 de tu curso."</td><td class="ost">CONFIRMA TU PRECIO 2026 · Precios desde. Según condiciones de cada escuela</td></tr></tbody></table></div>
+    </div>
+  </article>
+</section>
+
+<!-- ===================== VÍDEO 10 ===================== -->
+<section id="v10">
+  <article class="video">
+    <div class="vhead">
+      <div class="eyebrow">Vídeo 10 · Consciente del producto · Historia real</div>
+      <h3>"3 cosas que haría distinto si me viniera en 2027"</h3>
+      <p class="why">La talento que ya vive en Australia habla desde su experiencia. Cada consejo lleva a una ventaja real de matricularse ahora con Dingoos. Funciona por credibilidad: no lo dice la marca, lo dice alguien que ya lo ha hecho.</p>
+      <div class="vmeta"><span>Talento A</span><span>Exterior (costa o rocas, plano de brazos abiertos) + interior</span><span>≈ 39 s</span><span>Tono: personal, de consejo</span></div>
+    </div>
+    <div class="vbody">
+      <div class="specs"><div class="spec"><span class="k">Para quién</span><p>Ya quiere irse en 2027 y quiere hacerlo bien a la primera.</p></div><div class="spec"><span class="k">Objetivo del vídeo</span><p>Que se fíe de ella y pida su curso con precio de 2026.</p></div><div class="spec"><span class="k">Importante</span><p>Los tres consejos tienen que ser suyos y verdaderos. Si alguno no encaja con su historia, se cambia <span class="chk">validar con ella</span>.</p></div></div>
+      <div><h4>3 hooks para grabar</h4>
+        <ol class="hooks"><li>"Llevo [X] años en Australia. Esto es lo que haría distinto si me viniera en 2027."</li><li>"3 cosas que me habría gustado saber antes de venir a estudiar a Australia."</li><li>"Si te vienes a Australia en 2027, haz estas 3 cosas antes de enero."</li></ol></div>
+      <div class="copyrow"><h4>Guion</h4><button class="copy" type="button" data-target="s10">Copiar guion</button></div>
+      <div class="tablebox"><table class="script" id="s10">
+        <thead><tr><th>Tiempo</th><th>Plano</th><th>Voz</th><th>Texto en pantalla</th></tr></thead>
+        <tbody><tr><td class="mono">0–3 s</td><td class="shot">Plano de brazos abiertos frente al mar. Corte a selfie.</td><td class="vo">"Llevo [X] años en Australia. Esto es lo que haría distinto si me viniera en 2027."</td><td class="ost">[X] AÑOS EN AUSTRALIA</td></tr><tr><td class="mono">3–10 s</td><td class="shot">Interior, plano medio. Cuenta con los dedos.</td><td class="vo">"Una: elegiría primero qué estudiar y después la ciudad. Lo que estudias decide la escuela, los meses y el precio."</td><td class="ost">1/3 · PRIMERO QUÉ ESTUDIAR</td></tr><tr><td class="mono">10–17 s</td><td class="shot">Inserto: videollamada con el guía.</td><td class="vo">"Dos: no pagaría por la asesoría. Con Dingoos no te la cobran, ni el trámite del visado, porque les pagan las escuelas."</td><td class="ost">2/3 · ASESORÍA + TRÁMITE: 0</td></tr><tr><td class="mono">17–26 s</td><td class="shot">Inserto: folio con el precio escrito.</td><td class="vo">España: "Tres: me matricularía antes de enero, que es cuando las escuelas suelen actualizar precios. Ahora, 24 semanas salen desde 2.900 euros."<br>Chile y México: "…desde 4.776 dólares australianos."</td><td class="ost">3/3 · ANTES DE ENERO · 24 SEM. DESDE 2.900 € (Latam: 4.776 AUD)</td></tr><tr><td class="mono">26–32 s</td><td class="shot">Vuelve a ella, exterior.</td><td class="vo">"Si Australia es un 'algún día', guárdate este vídeo. Si ya está en tu 2027, no esperes."</td><td class="ost">SI YA ESTÁ EN TU 2027…</td></tr><tr><td class="mono">32–39 s</td><td class="shot">Señala hacia abajo. Inserto del formulario.</td><td class="vo">"Toca 'Más información', dinos tu nivel de inglés y cuántos meses, y tu guía te manda tu curso con precio de 2026."</td><td class="ost">PIDE TU CURSO 2026 · Precios desde. Según condiciones de cada escuela</td></tr></tbody></table></div>
+    </div>
+  </article>
+</section>
+
+<section id="entrega">
+  <div class="sec-head"><div class="eyebrow">Entrega</div><h2>Qué nos tenéis que mandar</h2></div>
+  <div class="checklist">
+    <div><h4>Por cada vídeo</h4><p>La toma completa, los 3 hooks (2 tomas de cada uno), las frases de entrada por país y las frases con precio en euros y en dólares australianos.</p></div>
+    <div><h4>B-roll</h4><p>Aula y pasillo de la escuela, campus, playa o costa, ciudad reconocible (no Perth), videollamada con el guía y móvil rellenando el formulario.</p></div>
+    <div><h4>Nombres de archivo</h4><p class="mono">DNG_1226_V1_HOOK2_ES.mp4<br>DNG_1226_V10_COMPLETO_LATAM.mp4<br>DNG_1226_BROLL_ESCUELA_01.mp4</p></div>
+    <div><h4>Antes de grabar</h4><p>Revisad las etiquetas <span class="chk">en amarillo</span>: la escuela de los 1.000 AUD, quién graba V5, V7 y V8, el horario y los permisos de la escuela, la pregunta real del V9 y los consejos de la Talento A en el V10. Todo lo que se diga tiene que ser real.</p></div>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="wrap"><span><b>Navy Marketing</b> · navymarketing.es</span><span>Briefing preparado para Dingoos · Diciembre 2026</span></div></footer>
+
+<script>
+document.querySelectorAll('button.copy').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    var t=document.getElementById(btn.dataset.target);
+    var rows=[].slice.call(t.querySelectorAll('tbody tr')).map(function(r){
+      var c=r.querySelectorAll('td');
+      return c[0].innerText+' | PLANO: '+c[1].innerText+'\nVOZ: '+c[2].innerText+'\nTEXTO: '+c[3].innerText;
+    }).join('\n\n');
+    var done=function(){btn.textContent='Copiado';setTimeout(function(){btn.textContent='Copiar guion'},1600)};
+    try{navigator.clipboard.writeText(rows).then(done,function(){sel(t)});}catch(e){sel(t)}
+  });
+});
+function sel(el){var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r);}
+</script>
+
+</body></html>
